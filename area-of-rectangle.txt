@@ -1,0 +1,8 @@
+Algorithm CountAreaOfRectangle
+Input: length = 5, width = 3
+Output: area
+
+Begin
+    area = length * width
+    Print "Area = ", area
+End
